@@ -1,14 +1,14 @@
 {
  "termino": "2024-2027",
  "municipio": "Colima",
- "generado": "2026-12-15T11:14:31+00:00",
+ "generado": "2026-12-17T18:52:13+00:00",
  "cobertura": {
-  "actas_en_termino": 95,
+  "actas_en_termino": 96,
   "con_resumen": 95,
   "con_tier_a": 95,
   "con_ficha_decision": 95,
   "con_asistencia": 95,
-  "nota": "Análisis parcial: 95 de 95 actas del término tienen resumen, 95 tienen los campos analíticos (categoría, votación, colonias, montos) y 95 tienen ficha de decisión (beneficiario, votos en contra, abstenciones, comisión, autoría). Las cifras crecen conforme avanza el procesamiento."
+  "nota": "Análisis parcial: 95 de 96 actas del término tienen resumen, 95 tienen los campos analíticos (categoría, votación, colonias, montos) y 95 tienen ficha de decisión (beneficiario, votos en contra, abstenciones, comisión, autoría). Las cifras crecen conforme avanza el procesamiento."
  },
  "decisiones": {
   "n_puntos": 1081,
@@ -953,6 +953,14 @@
     "pdf_url": "https://www.colima.gob.mx/portal2016/wp-content/uploads/2026/10/acta-no-92.pdf"
    },
    {
+    "acta": "2024-2027-93",
+    "no_acta": 93,
+    "fecha": "2026-10-01",
+    "n_puntos": 14,
+    "procesada": false,
+    "pdf_url": "https://www.colima.gob.mx/portal2016/wp-content/uploads/2026/12/acta-no-93_opt.pdf"
+   },
+   {
     "acta": "2024-2027-94",
     "no_acta": 94,
     "fecha": "2026-10-05",
@@ -977,15 +985,14 @@
     "pdf_url": "https://www.colima.gob.mx/portal2016/wp-content/uploads/2026/11/acta-no-98.pdf"
    }
   ],
-  "nota": "Las 95 sesiones del término según el índice oficial, procesadas o no. Esta sección no depende del OCR."
+  "nota": "Las 96 sesiones del término según el índice oficial, procesadas o no. Esta sección no depende del OCR."
  },
  "integridad": {
-  "actas_en_termino": 95,
+  "actas_en_termino": 96,
   "sin_agenda_publicada": [],
   "sin_enlace_pdf": [],
   "sin_fecha_publicada": [],
   "huecos_de_numeracion": [
-   93,
    96,
    97
   ],
