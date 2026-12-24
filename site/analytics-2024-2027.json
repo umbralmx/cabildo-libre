@@ -1,14 +1,14 @@
 {
  "termino": "2024-2027",
  "municipio": "Colima",
- "generado": "2026-12-21T21:58:14+00:00",
+ "generado": "2026-12-24T19:51:04+00:00",
  "cobertura": {
-  "actas_en_termino": 96,
+  "actas_en_termino": 97,
   "con_resumen": 95,
   "con_tier_a": 95,
   "con_ficha_decision": 95,
   "con_asistencia": 95,
-  "nota": "Análisis parcial: 95 de 96 actas del término tienen resumen, 95 tienen los campos analíticos (categoría, votación, colonias, montos) y 95 tienen ficha de decisión (beneficiario, votos en contra, abstenciones, comisión, autoría). Las cifras crecen conforme avanza el procesamiento."
+  "nota": "Análisis parcial: 95 de 97 actas del término tienen resumen, 95 tienen los campos analíticos (categoría, votación, colonias, montos) y 95 tienen ficha de decisión (beneficiario, votos en contra, abstenciones, comisión, autoría). Las cifras crecen conforme avanza el procesamiento."
  },
  "decisiones": {
   "n_puntos": 1081,
@@ -983,18 +983,30 @@
     "n_puntos": 6,
     "procesada": true,
     "pdf_url": "https://www.colima.gob.mx/portal2016/wp-content/uploads/2026/11/acta-no-98.pdf"
+   },
+   {
+    "acta": "2024-2027-103",
+    "no_acta": 103,
+    "fecha": "2026-12-04",
+    "n_puntos": 8,
+    "procesada": false,
+    "pdf_url": "https://www.colima.gob.mx/portal2016/wp-content/uploads/2026/12/acta-no-103.pdf"
    }
   ],
-  "nota": "Las 96 sesiones del término según el índice oficial, procesadas o no. Esta sección no depende del OCR."
+  "nota": "Las 97 sesiones del término según el índice oficial, procesadas o no. Esta sección no depende del OCR."
  },
  "integridad": {
-  "actas_en_termino": 96,
+  "actas_en_termino": 97,
   "sin_agenda_publicada": [],
   "sin_enlace_pdf": [],
   "sin_fecha_publicada": [],
   "huecos_de_numeracion": [
    96,
-   97
+   97,
+   99,
+   100,
+   101,
+   102
   ],
   "numeros_duplicados": [],
   "nota": "Vacíos de la fuente, no imputados: sesiones cuyo órden del día no aparece en el índice, sin enlace al PDF o sin fecha, números de acta ausentes en el rango del término, y números que la fuente asigna a dos sesiones distintas. Se declaran tal como están: no se renumera ni se rellena nada."
