@@ -1,0 +1,220 @@
+{
+ "id": "2024-2027-103",
+ "no_acta": 103,
+ "fecha": "2026-12-04",
+ "periodo": "2024-2027",
+ "esquema": 3,
+ "modelo": "deepseek-v4-flash",
+ "montos_descartados": [],
+ "fuente_texto": "tesseract-spa",
+ "generado": "2026-12-26T13:59:09+00:00",
+ "lectura": {
+  "chars_ocr": 117185,
+  "chars_leidos": 117185,
+  "ventanas": 3,
+  "ventanas_fallidas": 0,
+  "completa": true
+ },
+ "puntos_en_conflicto": [],
+ "orden_del_dia_modificado": false,
+ "resumen_sesion": "Se dispensó la lectura de las actas 99, 101 y 102 y se aprobó el acta 102; además se dio lectura al dictamen del Programa de Desarrollo Urbano de Colima, El Chanal y La Capacha, aún sin votar.",
+ "puntos": [
+  {
+   "n": 1,
+   "numeral": "I",
+   "resumen": "Se pasó lista de asistencia con el Presidente, la Síndica y nueve regidores presentes, una regidora vía remota y dos faltas justificadas.",
+   "sentido": "tramite",
+   "categoria": "tramite",
+   "votacion": "no_determinable",
+   "colonias": [],
+   "obras": [],
+   "montos": [],
+   "beneficiario": null,
+   "votos_en_contra": [],
+   "abstenciones": [],
+   "comision": null,
+   "autor": null
+  },
+  {
+   "n": 2,
+   "numeral": "II",
+   "resumen": "Se declaró el quórum legal y se instaló formalmente la sesión extraordinaria.",
+   "sentido": "tramite",
+   "categoria": "tramite",
+   "votacion": "no_determinable",
+   "colonias": [],
+   "obras": [],
+   "montos": [],
+   "beneficiario": null,
+   "votos_en_contra": [],
+   "abstenciones": [],
+   "comision": null,
+   "autor": null
+  },
+  {
+   "n": 3,
+   "numeral": "III",
+   "resumen": "El Secretario del Ayuntamiento dio lectura al orden del día previsto para la sesión.",
+   "sentido": "tramite",
+   "categoria": "tramite",
+   "votacion": "no_determinable",
+   "colonias": [],
+   "obras": [],
+   "montos": [],
+   "beneficiario": null,
+   "votos_en_contra": [],
+   "abstenciones": [],
+   "comision": null,
+   "autor": null
+  },
+  {
+   "n": 4,
+   "numeral": "IV",
+   "resumen": "Se dispensó por unanimidad la lectura de las actas 99, 101 y 102 y se aprobó el acta 102 por mayoría, pese a las observaciones de la Regidora Azucena López Legorreta sobre un financiamiento de 55 millones de pesos; las actas 99 y 101 quedaron pendientes para la próxima sesión.",
+   "sentido": "aprobado",
+   "categoria": "tramite",
+   "votacion": "mayoria",
+   "colonias": [],
+   "obras": [],
+   "montos": [
+    {
+     "texto": "55 millones de pesos",
+     "valor_mxn": 55000000
+    }
+   ],
+   "beneficiario": null,
+   "votos_en_contra": [
+    {
+     "nombre": "Regidora C. Azucena López Legorreta",
+     "id": "azucena-lopez-legorreta"
+    }
+   ],
+   "abstenciones": [
+    {
+     "nombre": "Regidora Licda. Diana Gabriela Vizcaíno Aguirre",
+     "id": "diana-gabriela-vizcaino-aguirre"
+    }
+   ],
+   "comision": null,
+   "autor": null
+  },
+  {
+   "n": 5,
+   "numeral": "V",
+   "resumen": "Se aprobó el Programa de Desarrollo Urbano del Centro de Población de Colima, que integra las localidades de La Capacha y El Chanal, y se ordenó su publicación en el Periódico Oficial y su inscripción en el Registro Público dentro de 30 días naturales; votaron en contra dos regidoras.",
+   "sentido": "aprobado",
+   "categoria": "reglamento_normativo",
+   "votacion": "mayoria",
+   "colonias": [
+    "Colima",
+    "La Capacha",
+    "El Chanal",
+    "Lo de Villa",
+    "La Estancia",
+    "colonia Centro"
+   ],
+   "obras": [
+    "Programa de Desarrollo Urbano del Centro de Población de Colima, Colima",
+    "Programa de Desarrollo Urbano del Centro de Población de Colima, Colima que inte"
+   ],
+   "montos": [],
+   "beneficiario": {
+    "nombre": "H. Ayuntamiento Constitucional de Colima",
+    "tipo": "dependencia"
+   },
+   "votos_en_contra": [
+    {
+     "nombre": "C. Azucena López Legorreta",
+     "id": "azucena-lopez-legorreta"
+    },
+    {
+     "nombre": "Licda. Diana Gabriela Vizcaíno Aguirre",
+     "id": "diana-gabriela-vizcaino-aguirre"
+    }
+   ],
+   "abstenciones": [],
+   "comision": "Comisión de Desarrollo Urbano y Vivienda",
+   "autor": {
+    "nombre": "Regidora Licda. Claudia Janeth Farías López",
+    "id": "claudia-janeth-farias-lopez"
+   }
+  },
+  {
+   "n": 6,
+   "numeral": "VI",
+   "resumen": "Se aprobó reformar el Reglamento de Zonificación para regular los usos del suelo y el establecimiento de estaciones de servicio (gasolineras) en el municipio.",
+   "sentido": "aprobado",
+   "categoria": "reglamento_normativo",
+   "votacion": "mayoria",
+   "colonias": [],
+   "obras": [],
+   "montos": [],
+   "beneficiario": null,
+   "votos_en_contra": [
+    {
+     "nombre": "C. Azucena López Legorreta",
+     "id": "azucena-lopez-legorreta"
+    },
+    {
+     "nombre": "Licda. Diana Gabriela Vizcaíno Aguirre",
+     "id": "diana-gabriela-vizcaino-aguirre"
+    }
+   ],
+   "abstenciones": [],
+   "comision": "Comisiones de Gobernación y Reglamentos y de Desarrollo Urbano y Vivienda",
+   "autor": {
+    "nombre": "Lic. Francisco Javier Bravo Gallardo",
+    "id": "francisco-javier-bravo-gallardo"
+   }
+  },
+  {
+   "n": 7,
+   "numeral": "VII",
+   "resumen": "Se aprobó celebrar el Segundo Informe Anual de la Gestión Administrativa el 8 de diciembre a las 8:30 horas en el Auditorio Municipal \"General Manuel Álvarez\", con intervenciones de hasta 3 minutos por fracción partidista.",
+   "sentido": "aprobado",
+   "categoria": "otro",
+   "votacion": "mayoria",
+   "colonias": [],
+   "obras": [],
+   "montos": [],
+   "beneficiario": null,
+   "votos_en_contra": [
+    {
+     "nombre": "C. Azucena López Legorreta",
+     "id": "azucena-lopez-legorreta"
+    },
+    {
+     "nombre": "Licda. Diana Gabriela Vizcaíno Aguirre",
+     "id": "diana-gabriela-vizcaino-aguirre"
+    }
+   ],
+   "abstenciones": [
+    {
+     "nombre": "Dra. Itzel Sarahí Ríos de la Mora",
+     "id": "itzel-sarahi-rios-de-la-mora"
+    }
+   ],
+   "comision": null,
+   "autor": {
+    "nombre": "Dra. Itzel Sarahí Ríos de la Mora",
+    "id": "itzel-sarahi-rios-de-la-mora"
+   }
+  },
+  {
+   "n": 8,
+   "numeral": "VIII",
+   "resumen": "Se declaró clausurada la sesión a las 20:45 horas, al agotarse el orden del día.",
+   "sentido": "tramite",
+   "categoria": "tramite",
+   "votacion": "no_determinable",
+   "colonias": [],
+   "obras": [],
+   "montos": [],
+   "beneficiario": null,
+   "votos_en_contra": [],
+   "abstenciones": [],
+   "comision": null,
+   "autor": null
+  }
+ ]
+}

@@ -1,0 +1,402 @@
+{
+ "id": "2024-2027-93",
+ "no_acta": 93,
+ "fecha": "2026-10-01",
+ "periodo": "2024-2027",
+ "esquema": 3,
+ "modelo": "deepseek-v4-flash",
+ "montos_descartados": [],
+ "fuente_texto": "tesseract-spa",
+ "generado": "2026-12-26T14:01:18+00:00",
+ "lectura": {
+  "chars_ocr": 140967,
+  "chars_leidos": 140967,
+  "ventanas": 4,
+  "ventanas_fallidas": 0,
+  "completa": true
+ },
+ "puntos_en_conflicto": [],
+ "orden_del_dia_modificado": false,
+ "resumen_sesion": "El Cabildo aprobó el Cuarto Listado de Obras del POA 2026 por 5.26 millones de pesos y el recinto ferial para el Festival de la Cerveza Colima; también revisó la incorporación del fraccionamiento Bosques del Sur.",
+ "puntos": [
+  {
+   "n": 1,
+   "numeral": "I",
+   "resumen": "Se pasó lista y se registró la asistencia de la Presidenta Municipal, la Síndica, regidoras y regidores, con una asistencia vía remota.",
+   "sentido": "tramite",
+   "categoria": "tramite",
+   "votacion": "no_determinable",
+   "colonias": [],
+   "obras": [],
+   "montos": [],
+   "beneficiario": null,
+   "votos_en_contra": [],
+   "abstenciones": [],
+   "comision": null,
+   "autor": null
+  },
+  {
+   "n": 2,
+   "numeral": "II",
+   "resumen": "Habiendo quórum legal, se declaró formalmente instalada la Sesión.",
+   "sentido": "tramite",
+   "categoria": "tramite",
+   "votacion": "no_determinable",
+   "colonias": [],
+   "obras": [],
+   "montos": [],
+   "beneficiario": null,
+   "votos_en_contra": [],
+   "abstenciones": [],
+   "comision": null,
+   "autor": null
+  },
+  {
+   "n": 3,
+   "numeral": "III",
+   "resumen": "El Secretario del Ayuntamiento dio lectura al Orden del Día previsto para la Sesión.",
+   "sentido": "tramite",
+   "categoria": "tramite",
+   "votacion": "no_determinable",
+   "colonias": [],
+   "obras": [],
+   "montos": [],
+   "beneficiario": null,
+   "votos_en_contra": [],
+   "abstenciones": [],
+   "comision": null,
+   "autor": null
+  },
+  {
+   "n": 4,
+   "numeral": "IV",
+   "resumen": "Se dispensó la lectura de las Actas 87, 90, 91 y 92; se aprobó el Acta 87 por mayoría y las Actas 90 y 92 por unanimidad, mientras que la presentación del Acta 91 quedó pendiente para la próxima sesión.",
+   "sentido": "aprobado",
+   "categoria": "tramite",
+   "votacion": "no_determinable",
+   "colonias": [],
+   "obras": [],
+   "montos": [],
+   "beneficiario": null,
+   "votos_en_contra": [],
+   "abstenciones": [],
+   "comision": null,
+   "autor": null
+  },
+  {
+   "n": 5,
+   "numeral": "V",
+   "resumen": "Se aprobó el Cuarto Listado de Obras del POA 2026 con tres obras de pavimentación y empedrado en La Armonía, Centro e Infonavit La Estancia, financiadas con FAISMUN por un total de 5,264,417.10 pesos.",
+   "sentido": "aprobado",
+   "categoria": "obra_publica",
+   "votacion": "unanime",
+   "colonias": [
+    "COLONIA LA ARMONIA",
+    "COLONIA CENTRO",
+    "COLONIA INFONAVIT LA ESTANCIA"
+   ],
+   "obras": [
+    "REHABILITACIÓN DE PAVIMENTACIÓN ASFÁLTICA EN COLIMA, COLONIA LA ARMONÍA, EN LA C",
+    "REHABILITACIÓN DE PAVIMENTACIÓN ASFÁLTICA EN COLIMA, COLONIA CENTRO EN LA AVENID",
+    "REHABILITACIÓN DE EMPEDRADO EN COLIMA, COLONIA INFONAVIT LA ESTANCIA, EN CALLE H"
+   ],
+   "montos": [
+    {
+     "texto": "$2,373,581.43",
+     "valor_mxn": 2373581.43
+    },
+    {
+     "texto": "$2,056,177.85",
+     "valor_mxn": 2056177.85
+    },
+    {
+     "texto": "$834,657.82",
+     "valor_mxn": 834657.82
+    },
+    {
+     "texto": "$5,264,417.10 (Cinco Millones Doscientos Sesenta y Cuatro Mil Cuatrocientos Diecisiete pesos 10/100 M.N.)",
+     "valor_mxn": 5264417.1
+    }
+   ],
+   "beneficiario": null,
+   "votos_en_contra": [],
+   "abstenciones": [],
+   "comision": "Comisiones conjuntas de Planeación, Obras y Servicios Públicos y Hacienda Municipal",
+   "autor": {
+    "nombre": "Dra. Itzel Sarahí Ríos de la Mora",
+    "id": "itzel-sarahi-rios-de-la-mora"
+   }
+  },
+  {
+   "n": 6,
+   "numeral": "VI",
+   "resumen": "Se aprobó declarar Recinto Ferial el Jardín Libertad y sus inmediaciones para el Festival de la Cerveza Colima del 2 al 4 de octubre de 2026, con cobro de derechos por uso de vía pública, venta de bebidas alcohólicas y recolección de residuos por un total de 1,448.78 pesos.",
+   "sentido": "aprobado",
+   "categoria": "otro",
+   "votacion": "unanime",
+   "colonias": [],
+   "obras": [
+    "Jardín Libertad y sus inmediaciones: calles Francisco I. Madero, Reforma, Degoll",
+    "FESTIVAL DE LA CERVEZA COLIMA (IV Cerveza Fest)"
+   ],
+   "montos": [
+    {
+     "texto": "$158.37",
+     "valor_mxn": 158.37
+    },
+    {
+     "texto": "$586.55",
+     "valor_mxn": 586.55
+    },
+    {
+     "texto": "$703.86",
+     "valor_mxn": 703.86
+    },
+    {
+     "texto": "$1,448.78",
+     "valor_mxn": 1448.78
+    }
+   ],
+   "beneficiario": {
+    "nombre": "comité organizador del Festival de la Cerveza Colima",
+    "tipo": "otro"
+   },
+   "votos_en_contra": [],
+   "abstenciones": [],
+   "comision": "Comisiones conjuntas de Educación, Cultura y Recreación; Hacienda Municipal; Comercios, Mercados y Restaurantes; Patrimonio Municipal; y Turismo, Fomento Económico y Empresarial",
+   "autor": {
+    "nombre": "Mtro. Federico Rangel Lozano",
+    "id": "federico-rangel-lozano"
+   }
+  },
+  {
+   "n": 7,
+   "numeral": "VII",
+   "resumen": "Se aprueba la incorporación municipal anticipada de la Etapa 11 del fraccionamiento Bosques del Sur Cuarta Sección, promovida por Hausbauer S.A. de C.V., con 41 lotes y fianzas por $3,562,218.88 y $164,686.36.",
+   "sentido": "aprobado",
+   "categoria": "fraccionamiento",
+   "votacion": "unanime",
+   "colonias": [
+    "BOSQUES DEL SUR CUARTA SECCIÓN"
+   ],
+   "obras": [
+    "calles BOSQUES DE MAZAMITLA, BOSQUE ENCANTADO Y BOSQUE DE LA CUENCA",
+    "BOSQUES DE MAZAMITLA",
+    "BOSQUE ENCANTADO",
+    "BOSQUE DE LA CUENCA"
+   ],
+   "montos": [
+    {
+     "texto": "$3,562,218.88 (TRES MILLÓNES QUINIENTOS SESENTA Y DOS MIL DOSCIENTOS DIECIOCHO PESOS 88/100 M.N.)",
+     "valor_mxn": 3562218.88
+    },
+    {
+     "texto": "$3,562,218.88",
+     "valor_mxn": 3562218.88
+    },
+    {
+     "texto": "$164,686.36",
+     "valor_mxn": 164686.36
+    }
+   ],
+   "beneficiario": {
+    "nombre": "HAUSBAUER S.A. DE C.V.",
+    "tipo": "empresa"
+   },
+   "votos_en_contra": [],
+   "abstenciones": [],
+   "comision": "Comisión de Desarrollo Urbano y Vivienda",
+   "autor": {
+    "nombre": "Dra. Itzel Sarahí Ríos de la Mora",
+    "id": "itzel-sarahi-rios-de-la-mora"
+   }
+  },
+  {
+   "n": 8,
+   "numeral": "VIII",
+   "resumen": "Se aprueba declarar por única vez recinto oficial el Fraccionamiento Real La Floresta para celebrar sesión extraordinaria de Cabildo el 6 de octubre de 2026 a las 18:00 horas, con el fin de presentar el dictamen de municipalización de las etapas 1, 2, 3 y 4.",
+   "sentido": "aprobado",
+   "categoria": "tramite",
+   "votacion": "unanime",
+   "colonias": [
+    "Real La Floresta"
+   ],
+   "obras": [],
+   "montos": [],
+   "beneficiario": {
+    "nombre": "Real La Floresta",
+    "tipo": "fraccionamiento"
+   },
+   "votos_en_contra": [],
+   "abstenciones": [],
+   "comision": null,
+   "autor": {
+    "nombre": "Dra. Itzel Sarahí Ríos de la Mora",
+    "id": "itzel-sarahi-rios-de-la-mora"
+   }
+  },
+  {
+   "n": 9,
+   "numeral": "IX",
+   "resumen": "Se aprueba la expedición de tres licencias para venta y consumo de bebidas alcohólicas: dos tiendas de abarrotes de Víctor Hugo Rodríguez Ascencio (ABARROTES ROA y ABARROTES ROAS) y el autoservicio SÚPER MEXICANA de Super Mexicana S.A. de C.V., previo pago de derechos en 45 días hábiles.",
+   "sentido": "aprobado",
+   "categoria": "licencia",
+   "votacion": "unanime",
+   "colonias": [
+    "Antorchista III",
+    "Mirador de la Cumbre",
+    "Villa Verde"
+   ],
+   "obras": [],
+   "montos": [],
+   "beneficiario": {
+    "nombre": "Víctor Hugo Rodríguez Ascencio y SUPER MEXICANA S.A. DE C.V.",
+    "tipo": "otro"
+   },
+   "votos_en_contra": [],
+   "abstenciones": [],
+   "comision": "Comisión de Comercio, Mercados y Restaurantes",
+   "autor": {
+    "nombre": "Lic. Juan Carlos Gómez Díaz",
+    "id": "juan-carlos-gomez-diaz"
+   }
+  },
+  {
+   "n": 10,
+   "numeral": "X",
+   "resumen": "Se aprueba suscribir un convenio de colaboración con la Federación Interinstitucional de Profesionales y de Gestión Educativa, S.C., propietaria de Universidad Antares, para servicio social, prácticas profesionales, capacitación e investigación, y un descuento de hasta 30% en colegiaturas para trabajadores del Ayuntamiento y familiares directos.",
+   "sentido": "aprobado",
+   "categoria": "convenio",
+   "votacion": "unanime",
+   "colonias": [],
+   "obras": [],
+   "montos": [],
+   "beneficiario": {
+    "nombre": "Federación Interinstitucional de Profesionales y de Gestión Educativa, S.C.",
+    "tipo": "otro"
+   },
+   "votos_en_contra": [],
+   "abstenciones": [],
+   "comision": "Comisiones conjuntas de EDUCACIÓN, CULTURA Y RECREACIÓN Y GOBERNACION Y REGLAMENTOS",
+   "autor": {
+    "nombre": "Mtro. Federico Rangel Lozano",
+    "id": "federico-rangel-lozano"
+   }
+  },
+  {
+   "n": 11,
+   "numeral": "XI",
+   "resumen": "Se aprobó reformar los artículos 240 y 241 y adicionar los artículos 241 BIS y 246 BIS del Reglamento de Tránsito y de la Seguridad Vial: las audiencias ante el Juez Cívico serán voluntarias, se podrán pagar multas por medios digitales con descuento de 50% en cinco días o 25% hasta el día 15, y se podrá retener licencia o tarjeta si el infractor no comparece.",
+   "sentido": "aprobado",
+   "categoria": "reglamento_normativo",
+   "votacion": "mayoria",
+   "colonias": [],
+   "obras": [],
+   "montos": [],
+   "beneficiario": null,
+   "votos_en_contra": [
+    {
+     "nombre": "C. Azucena López Legorreta",
+     "id": "azucena-lopez-legorreta"
+    },
+    {
+     "nombre": "Licda. Diana Gabriela Vizcaíno Aguirre",
+     "id": "diana-gabriela-vizcaino-aguirre"
+    }
+   ],
+   "abstenciones": [
+    {
+     "nombre": "Licda. Elia Margarita Moreno González",
+     "id": "elia-margarita-moreno-gonzalez"
+    }
+   ],
+   "comision": "Comisiones conjuntas de GOBERNACIÓN Y REGLAMENTOS y DE SEGURIDAD PÚBLICA, TRÁNSITO Y MOVILIDAD",
+   "autor": {
+    "nombre": "Lic. Francisco Javier Bravo Gallardo",
+    "id": "francisco-javier-bravo-gallardo"
+   }
+  },
+  {
+   "n": 12,
+   "numeral": "XII",
+   "resumen": "Se presentó el Calendario Trimestral de Sesiones Ordinarias de octubre a diciembre de 2026, con fechas 14 y 26 de octubre, 13 y 27 de noviembre, y 14 y 21 de diciembre, en el Auditorio Municipal.",
+   "sentido": "tramite",
+   "categoria": "tramite",
+   "votacion": "no_determinable",
+   "colonias": [],
+   "obras": [],
+   "montos": [],
+   "beneficiario": null,
+   "votos_en_contra": [],
+   "abstenciones": [],
+   "comision": null,
+   "autor": null
+  },
+  {
+   "n": 13,
+   "numeral": "XIII",
+   "resumen": "En asuntos generales se reconoció a Ramón Ventura Esqueda, se informó de acciones de salud y prevención del cáncer, se cuestionó la compra de 1,300 luminarias por alrededor de 18 millones de pesos y se invitó al Mérito Ciudadano y al Festival de la Cerveza.",
+   "sentido": "tramite",
+   "categoria": "otro",
+   "votacion": "no_determinable",
+   "colonias": [],
+   "obras": [
+    "Palacio de Gobierno",
+    "Teatro Hidalgo",
+    "Catedral de Colima",
+    "Palacio Federal",
+    "Portal Medellín",
+    "antiguos puentes sobre el Río Colima"
+   ],
+   "montos": [
+    {
+     "texto": "dieciocho millones de pesos",
+     "valor_mxn": 18000000
+    },
+    {
+     "texto": "trece mil ochocientos cincuenta pesos por luminaria",
+     "valor_mxn": 13850
+    },
+    {
+     "texto": "ochenta y ocho millones de pesos con IVA",
+     "valor_mxn": 88000000
+    },
+    {
+     "texto": "cuatro millones novecientos pesos, por luminaria",
+     "valor_mxn": null
+    },
+    {
+     "texto": "seis millones cuatrocientos mil pesos",
+     "valor_mxn": 6400000
+    }
+   ],
+   "beneficiario": {
+    "nombre": "Maestro Arquitecto Ramón Ventura Esqueda",
+    "tipo": "persona"
+   },
+   "votos_en_contra": [],
+   "abstenciones": [],
+   "comision": null,
+   "autor": {
+    "nombre": "Mtro. Edgar Osiris Alcaraz Saucedo",
+    "id": "edgar-osiris-alcaraz-saucedo"
+   }
+  },
+  {
+   "n": 14,
+   "numeral": "XIV",
+   "resumen": "Se declaró clausurada la sesión ordinaria a las 12:33 horas del día de su fecha.",
+   "sentido": "tramite",
+   "categoria": "tramite",
+   "votacion": "no_determinable",
+   "colonias": [],
+   "obras": [],
+   "montos": [],
+   "beneficiario": null,
+   "votos_en_contra": [],
+   "abstenciones": [],
+   "comision": null,
+   "autor": null
+  }
+ ]
+}
